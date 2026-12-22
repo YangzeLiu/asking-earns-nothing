@@ -1,8 +1,9 @@
 # Asking Earns Nothing: Scoring the Decision to Act in BFCL Multi-Turn
 
-Yangze Liu and Zhongyi Han, Shandong University
+> [!IMPORTANT]
+> **Accepted at ICLR 2027** · [arXiv:2610.04429](https://arxiv.org/abs/2610.04429)
 
-Paper: [arXiv:2610.04429](https://arxiv.org/abs/2610.04429).
+Yangze Liu and Zhongyi Han, Shandong University
 
 BFCL multi-turn builds two of its four categories, `miss_func` and `miss_param`, around a
 turn on which the model is supposed to ask, and its scorer never looks at that turn. A
@@ -24,12 +25,16 @@ The repository contains the 223 scored twin pairs, a turn-level scorer that runs
 BFCL output directory without an API key, the 31 manually verified bad items with one
 reason each, and the scripts that produce the main table and the figures. The pairs sit in
 a manifest of all 365 content-verified pairs that also records every excluded pair and
-item with its reason. The scorer needs nothing but the Python standard library. Alongside
-these come the per-pair anchor certification, the world-changing label of each of the
-160 functions in the suite, a verifier that recomputes 591 published numbers and prints
-one PASS or FAIL line for each, and the prompt and per-turn outputs of the single-turn
+item with its reason. The scorer needs nothing but the Python standard library. The
+release also includes the per-pair anchor certification, the world-changing label for
+each of the 160 functions, and the prompt and per-turn outputs of the single-turn
 classifier that reads the held-back replies. Nothing that produces a number in Table 1
 calls a model.
+
+With NumPy and the original rollouts, the verifier runs 591 checks against
+`pairs_package/expected.json` and reports PASS, FAIL or SKIP for each. These checks
+cover the original release. They exclude the full executor replay for the credited
+measure and the experiments and analyses added in the revised paper.
 
 ## Quickstart
 
