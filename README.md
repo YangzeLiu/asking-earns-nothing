@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Accepted at ICLR 2027** · [arXiv:2610.04429](https://arxiv.org/abs/2610.04429)
 
-Yangze Liu and Zhongyi Han, Shandong University
+[Yangze Liu](https://yangzeliu.github.io/) and Zhongyi Han, Shandong University
 
 BFCL multi-turn builds two of its four categories, `miss_func` and `miss_param`, around a
 turn on which the model is supposed to ask, and its scorer never looks at that turn. A
